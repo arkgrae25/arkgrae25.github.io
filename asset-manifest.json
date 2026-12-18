@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "./static/css/main.507a9d8b.css",
+    "main.js": "./static/js/main.561c529d.js",
+    "static/js/453.662155c1.chunk.js": "./static/js/453.662155c1.chunk.js",
+    "static/media/bg-light.png": "./static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/00-use-case-consumer.png": "./static/media/00-use-case-consumer.f684dae220766aeddb6a.png",
+    "static/media/bg-dark.png": "./static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/linux-essentials.png": "./static/media/linux-essentials.0c1c15d106688b2f430a.png",
+    "static/media/ccna-enterprise-automation.png": "./static/media/ccna-enterprise-automation.b0fad19957b450f5a18d.png",
+    "static/media/ccna-intro-networks.png": "./static/media/ccna-intro-networks.fbe387d3e0347a97bd5e.png",
+    "static/media/ccna-switching-routing.png": "./static/media/ccna-switching-routing.5dc54bd6a76c11b4e0d1.png",
+    "static/media/powerbi-sales-model.png": "./static/media/powerbi-sales-model.6e3bcd5d96c92dfa0108.png",
+    "static/media/04-pulse-map.webp": "./static/media/04-pulse-map.39a35d6b72fc60250e11.webp",
+    "static/media/00-context-dfd.png": "./static/media/00-context-dfd.2a02fceff66fc491764e.png",
+    "static/media/profile.jpg": "./static/media/profile.7d669bf55a74b311febd.jpg",
+    "static/media/10-admin-insights.webp": "./static/media/10-admin-insights.026fe1d968f885b6491a.webp",
+    "static/media/07-rewards-pulse-points.webp": "./static/media/07-rewards-pulse-points.1e737d10b89cb9d8d913.webp",
+    "static/media/11-discover-trending-stores.webp": "./static/media/11-discover-trending-stores.1b8ec5e6967812492beb.webp",
+    "static/media/08-trendbot-ai-assistant.webp": "./static/media/08-trendbot-ai-assistant.c41da0cfe282465d0059.webp",
+    "static/media/trendpulse-playconsole.png": "./static/media/trendpulse-playconsole.035867391f3b4ee62e61.png",
+    "static/media/02-store-reviews-pulse-score.webp": "./static/media/02-store-reviews-pulse-score.32af4975cf22edafa9a0.webp",
+    "static/media/01-api-documentation.webp": "./static/media/01-api-documentation.70dd10094f547c5455c7.webp",
+    "index.html": "./index.html",
+    "main.507a9d8b.css.map": "./static/css/main.507a9d8b.css.map",
+    "main.561c529d.js.map": "./static/js/main.561c529d.js.map",
+    "453.662155c1.chunk.js.map": "./static/js/453.662155c1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.507a9d8b.css",
+    "static/js/main.561c529d.js"
+  ]
+}
